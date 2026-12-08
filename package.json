@@ -35,7 +35,7 @@
     "marked": "^18.4.0",
     "mermaid": "^12.4.1",
     "moment": "^2.31.0",
-    "octokit": "^5.0.5",
+    "octokit": "^5.0.7",
     "pdfjs-dist": "^6.5.438",
     "pinia": "^4.1.0",
     "tesseract.js": "^7.0.0",
